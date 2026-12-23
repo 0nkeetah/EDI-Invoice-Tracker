@@ -1,5 +1,5 @@
 # EDI-Invoice-Tracker
-This is an Excel workbook for keeping track of invoices sent through EDI (Electronic Data Interchange). It brings payment status, EDI acceptance, rejection follow-up and vendor onboarding into one place, so that anyone on the team can see which invoices need attention and who is looking after them. It needs no macros, add-ins or external connections.
+This is an Excel workbook and SQL for keeping track of invoices sent through EDI (Electronic Data Interchange). It brings payment status, EDI acceptance, rejection follow-up and vendor onboarding into one place, so that anyone on the team can see which invoices need attention and who is looking after them. It needs no macros, add-ins or external connections.
 
 What is in the workbook
 
